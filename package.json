@@ -1,0 +1,23 @@
+{
+  "name": "kriostestqa",
+  "version": "1.0.0",
+  "description": "It Contains the Assignment as Part of KRIOS L1 Round.",
+  "homepage": "https://github.com/ShubhamMP/KriosTestQA#readme",
+  "bugs": {
+    "url": "https://github.com/ShubhamMP/KriosTestQA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShubhamMP/KriosTestQA.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
